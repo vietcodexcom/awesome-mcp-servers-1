@@ -152,6 +152,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Automated extraction, transformation, and analysis of information from documents to make their content usable by software systems.
 
 - <img src="https://avatars.githubusercontent.com/u/166614754?s=200&v=4" height="14"/> [Adeu](https://github.com/dealfluence/adeu) - Automated DOCX Redlining Engine and "Virtual DOM" for Microsoft Word. Enables agents to read, diff, edit, and negotiate contracts locally or via live COM interop.
+- <img src="https://vietcodex.dev/assets/vietcodex-mark-512.png" height="14"/> [Vietcodex MCP](https://github.com/vietcodexcom/vietcodex-mcp) - 20 deterministic, 100% offline Windows 10/11 document, PDF Bates stamping, CMYK print preflight, blueprint scale, metadata scrubbing, bank PDF-to-Excel, and WinRT OCR redaction tools over local stdio (`npx -y @vietcodex/mcp`) with `--allowed-root` confinement and zero cloud uploads.
 
 
 <br />
